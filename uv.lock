@@ -351,7 +351,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "httpx", specifier = ">=0.27,<1" },
-    { name = "ksapi", specifier = ">=3.26.4,<4" },
+    { name = "ksapi", specifier = ">=3.56.3" },
     { name = "mcp", specifier = ">=1.2,<2" },
     { name = "pydantic", specifier = ">=2.6,<3" },
     { name = "pyright", marker = "extra == 'dev'", specifier = ">=1.1" },
@@ -366,7 +366,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "ksapi"
-version = "3.26.4"
+version = "3.56.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx2" },
@@ -374,9 +374,9 @@ dependencies = [
     { name = "python-dateutil" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b1/59/30b43645c76cbeae4d8f73f48afe86e5f4530b74a70f51fc3107e3d251aa/ksapi-3.26.4.tar.gz", hash = "sha256:57f09145bed9a6f713667f56e7fa5fab6cbf1295ea0497bf8ddd5db6eed20317", size = 581311, upload-time = "2026-11-06T14:11:33.023Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/00/d5/8c74100773b7dfa206148ad443b08e43acd2aeab23aa2b8d7461b9d1f9fc/ksapi-3.56.3.tar.gz", hash = "sha256:64161c3c9fc815f4250a8390b7957cf31c9544408d0773f521cbf39177a05f24", size = 741010, upload-time = "2026-12-31T06:41:52.395Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/56/36/9754adb993b894fff5aa66d967bd2cc30de603caf1d64f2c5e9722549f3b/ksapi-3.26.4-py3-none-any.whl", hash = "sha256:5471b34131ba1d1b5de3f6a089cf8096cb1ab1c7ccbe4d049d60db3107f6fb9d", size = 1519766, upload-time = "2026-11-06T14:11:31.26Z" },
+    { url = "https://files.pythonhosted.org/packages/30/29/0c71ab7900bbaf96ce699df1aaa944b100bd55ac9f332604848be6557908/ksapi-3.56.3-py3-none-any.whl", hash = "sha256:c25c9258d743d099d84cc093f2f8331ba880807b94d9c99b48be72f6fa96b30e", size = 2074651, upload-time = "2026-12-31T06:41:50.952Z" },
 ]
 
 [[package]]
